@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Ashi Jain",
+    "role": "CEO",
+    "linkedin": "https://www.linkedin.com/in/ajain0911/",
+    "twitter": "",
+    "discord": "",
+    "bio": "AI in healthcare and biology. Sutter Health, Stanford, biomedical engineering at Johns Hopkins."
+  },
+  {
+    "name": "Rohan Garg",
+    "role": "CTO",
+    "linkedin": "https://www.linkedin.com/in/rohan-garg-26467318b/",
+    "twitter": "",
+    "discord": "",
+    "bio": "Robotics at Stanford, formerly Field AI. Second place in the DARPA TIAMAT Challenge."
+  },
+  {
+    "name": "Vishantan Kumar",
+    "role": "CSO",
+    "linkedin": "https://www.linkedin.com/in/vkumar41/",
+    "twitter": "",
+    "discord": "",
+    "bio": "Director’s Medalist at IIT Delhi. Built ChatEHR at Stanford Health Care."
+  }
+]

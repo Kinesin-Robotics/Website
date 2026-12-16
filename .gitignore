@@ -1,0 +1,14 @@
+# Superseded copies of earlier designs, kept locally only
+studio/*-backup/
+studio/pre-*/
+studio/previous/
+
+# Archives and local tooling
+*.zip
+.claude/
+.DS_Store
+__pycache__/
+node_modules/
+
+# Older build output from another tool (its own empty git repo)
+kinesin/

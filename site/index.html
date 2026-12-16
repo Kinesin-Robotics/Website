@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kinesin Robotics — Autonomous wet labs</title>
+<meta name="description" content="Kinesin Robotics runs multi-week biology workflows autonomously inside your own lab, with robots and an AI co-scientist working on the instruments you already own.">
+<meta property="og:title" content="Kinesin Robotics — Autonomous wet labs">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Run multi-week biology workflows autonomously, inside your own lab.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="/assets/cover-4ae7634fd0e9.jpg"><meta property="og:image:alt" content="Two simulated robotic arms on a shared lab bench">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Kinesin Robotics","email":"info@kinesinrobotics.org","founder":[{"@type": "Person", "name": "Ashi Jain", "jobTitle": "CEO", "sameAs": "https://www.linkedin.com/in/ajain0911/"}, {"@type": "Person", "name": "Rohan Garg", "jobTitle": "CTO", "sameAs": "https://www.linkedin.com/in/rohan-garg-26467318b/"}, {"@type": "Person", "name": "Vishantan Kumar", "jobTitle": "CSO", "sameAs": "https://www.linkedin.com/in/vkumar41/"}]}</script>
+<meta name="theme-color" content="#183830">
+<link rel="icon" href="assets/Symbol-6fa379c3dbc9.svg">
+<link rel="stylesheet" href="assets/style-eb3bc83ee2ce.css">
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header>
+<a class="brand" href="#top"><img width="650" height="210" src="assets/Horizontal-1f26ff446bc0.svg" alt="Kinesin Robotics"></a>
+
+<a class="cta" href="#partner">Contact us</a>
+<button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+<nav id="links" aria-label="Main"><a href="#vision">The problem</a><a href="#platform">How it works</a><a href="#uses">Why Kinesin</a><a href="#research">Research</a><a href="#company">Company</a></nav>
+</header>
+<main id="content">
+<div class="theatre">
+<div class="journey"><div class="hold">
+<section class="intro" aria-labelledby="headline">
+<div class="resolve" aria-hidden="true"><div></div></div>
+<canvas aria-hidden="true" data-arm="assets/arm-3b480b1ea926.bin"></canvas>
+<div class="hero-copy">
+<h1 id="headline">Autonomous<br><em>wet labs.</em></h1>
+<p>Run multi-week biology workflows on their own, inside your own lab. Our robots and AI co-scientist work with the instruments you already have, and your scientists approve every decision.</p>
+<div class="actions"><a href="#demo" class="watch" data-jump="0"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path fill="currentColor" d="M2 1L13 7 2 13z"/></svg>Watch the robots</a>
+<a href="#platform">How it works <span aria-hidden="true">↓</span></a></div>
+</div>
+<button id="motion" aria-label="Pause artwork"><i></i></button>
+<div class="scroll-cue" aria-hidden="true">Scroll to explore <span>↓</span></div>
+</section>
+</div></div>
+<section class="bench"><h2>Inside the virtual lab</h2><p>Two arms. One shared bench.</p></section>
+<div id="demo" class="stage" role="region" aria-label="Workcell demo">
+<div class="screen">
+<video playsinline muted poster="assets/cover-4ae7634fd0e9.jpg" preload="none" aria-label="Simulated dual-arm workcell" aria-describedby="narration"><source media="(max-width: 650px)" type="video/mp4" src="assets/workcell-800-0fa0ba5ae080.mp4"><source type="video/mp4" src="assets/workcell-1440-b08f8637aaf7.mp4"></video>
+<canvas hidden tabindex="0" aria-label="Dual-arm workcell. Drag or use the arrow keys to rotate."></canvas>
+<div class="caption"><i></i> Workcell simulation</div>
+<button id="start-film" aria-label="Play simulation, 0:22"><span aria-hidden="true">▶</span>  0:22</button>
+<button id="mode">Explore in 3D</button>
+<div id="markers" hidden><button data-part="0">Pipette</button><button data-part="1">Plate</button><button data-part="2">Reader</button></div>
+</div>
+<div id="narration"></div>
+<div class="transport">
+<button id="play" aria-label="Pause simulation"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="pause" d="M5 4h5v16H5zM14 4h5v16h-5z"/><path class="start" d="M6 3l15 9-15 9z"/></svg></button>
+<input type="range" min="0" max="22" step=".01" value="0" aria-label="Simulation time">
+<output aria-live="off"></output>
+<button id="expand" aria-label="Toggle full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+</div>
+<div class="chapters" role="group" aria-label="Jump to a simulation chapter">
+<button data-time="0">Setup</button><button data-time="5.34">Transfer</button><button data-time="10.42">Scan</button><button data-time="14.67">Result</button>
+</div>
+</div>
+<p class="credit">A simulated run of our two-arm workcell, rendered in Blender. Switch to 3D to look at the instruments from any angle.</p>
+</div>
+<section class="band" id="vision">
+<div class="row">
+<h2>The problem</h2>
+<div><h3>AI sped up the dry lab. The wet lab hasn’t caught up.</h3>
+<p>Models can now propose more designs in a week than a team can test in a month. Testing them still means pipetting by hand, carrying plates between instruments and copying data from one system to the next.</p>
+<p>The instruments are already in the lab. What’s missing is something to connect them and keep the work going overnight, over weekends and through a workflow that takes weeks.</p></div>
+</div>
+<dl class="stats">
+<div><dt>49%</dt><dd>of a bench scientist’s week goes to manual data work<small>TetraScience survey, 2022</small></dd></div>
+<div><dt>70%</dt><dd>of scientists pipette by hand for over an hour every day<small>SPT Labtech survey, 2022</small></dd></div>
+<div><dt>65%</dt><dd>of biopharma lab equipment capacity sits unused<small>McKinsey, via Lab Manager, 2025</small></dd></div>
+</dl>
+<div id="platform">
+<div class="loop">
+<svg viewBox="0 0 520 410" role="img" aria-label="The research cycle links a scientist’s question, robotic work and new evidence back to the next question.">
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#547167"/></pattern><marker id="end" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L10 6 1 11" stroke="#cef277" stroke-width="1.7" fill="none"/></marker></defs>
+<rect width="520" height="410" fill="url(#grid)"/>
+<g stroke="#83a698" stroke-width="1.5" fill="none">
+<circle cx="260" cy="206" r="147" stroke-dasharray="2 6"/>
+<circle cx="260" cy="206" r="96" stroke-dasharray="2 6"/>
+<g marker-end="url(#end)" stroke="#cef277" stroke-width="2">
+<path d="M282 61 A147 147 0 0 1 397 260"/>
+<path d="M374 299 A147 147 0 0 1 146 299"/>
+<path d="M123 260 A147 147 0 0 1 238 61"/>
+</g></g>
+<g class="nodes"><circle cx="260" cy="59" r="10"/><circle cx="387" cy="280" r="10"/><circle cx="133" cy="280" r="10"/></g>
+<g fill="#fbfaf6" font-size="20" text-anchor="middle"><text x="260" y="29">Question</text><text x="450" y="287">Run</text><text x="56" y="287">Evidence</text></g>
+<g text-anchor="middle" fill="#cef277" font-size="25"><text x="260" y="199">Scientist</text><text x="260" y="228">review</text></g>
+</svg>
+</div>
+<div class="principles">
+<h3>How it works</h3>
+<details open><summary>You approve the plan</summary><p>Tell our AI co-scientist what you’re trying to find out. It drafts the protocol and shows you the papers and earlier runs it drew on. You edit it. Nothing runs until you sign off.</p></details>
+<details><summary>Robots run the whole workflow</summary><p>Our arms move samples between the instruments you already own and handle every step in between, day and night, for as many weeks as the workflow takes. Every transfer is logged, so you can see what happened at 3 a.m. without having been there.</p></details>
+<details><summary>You decide what’s next</summary><p>Results land in one place, already checked for quality and linked to the plan and robot log behind them. The co-scientist suggests follow-ups and says how sure it is. You choose whether to repeat, change or move on.</p></details>
+</div></div></section>
+<section id="uses" aria-labelledby="uses-title">
+<div class="kicker">Why Kinesin</div>
+<h3 id="uses-title">Automation that stays inside your lab.</h3>
+<div class="features">
+<div><div class="feature-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M11 30h19a7 7 0 0 0 1-14 10 10 0 0 0-19-2 8 8 0 0 0-1 16Z"/></svg></div><h4>Cloud labs</h4><p>You send your protocols, cell lines and data to someone else’s facility, and wait for results to come back.</p></div>
+<div><div class="feature-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M15 4h10M17 4v12L7 34q-1 3 2 3h22q3 0 2-3L23 16V4"/><path d="M11 27h18"/></svg></div><h4>Single-step automation</h4><p>A liquid handler speeds up one step. Scientists still carry plates to the next instrument and stitch the data together.</p></div>
+<div class="ours"><div class="feature-icon"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 34h32M8 34V16l12-8 12 8v18"/><path d="M15 34v-9h10v9"/></svg></div><h4>Kinesin</h4><p>Robots and an AI co-scientist run whole workflows on the instruments you already own. Your IP stays in your lab, and your equipment can run around the clock.</p></div>
+</div>
+<p class="scope">We’re starting with long cell workflows such as iPSC differentiation and antibody development, for biotech and pharma R&amp;D teams.</p>
+</section>
+<section class="row" id="research">
+<div class="research-index"><h2>Research</h2><canvas width="680" height="680" aria-hidden="true"></canvas></div>
+<div><h3>What we’re working on</h3><p>We build and test in simulation and on historical data first, so the problems show up there rather than on someone’s cells.</p><details><summary>Two arms, one bench</summary><p>How do two arms share a crowded bench? In our MuJoCo simulator, one arm handles a pipette while the other moves plates, lifts lids and loads instruments.</p>
+<p>The simulator tracks liquid movement and flags issues such as a blocked tip. If a reading looks unusual, researchers can go back to the robot’s action log.</p>
+<div class="clips">
+<a href="#demo" data-jump="1.93"><img loading="lazy" width="800" height="400" src="assets/tip-140e51143837.jpg" alt=""><span>Pipette close-up</span></a>
+<a href="#demo" data-jump="12.13"><img loading="lazy" width="800" height="400" src="assets/read-fd443d4283e3.jpg" alt=""><span>Inside the reader</span></a>
+</div>
+</details>
+<details><summary>From target to DNA</summary><p>Our platform takes a protein target through five stages of AI binder design and ends with DNA sequences for the wet lab to make and test.</p></details>
+<details><summary>An AI co-scientist</summary><p>Co-Scientist splits the work between three AI agents: one drafts the plan, one runs the simulated experiment and one reads the results. A scientist approves each step.</p><p>Every experiment keeps its protocol versions, robot actions, measurements and analysis in one place, including the quality checks and the caveats.</p><a href="#platform">See how it works ↑</a></details>
+<details><summary>Keeping track of decisions</summary><p>We built our first workspace for this, RetInA-Loop, with a retinal research team. It puts the original papers, the AI’s actions and the team’s design history side by side.</p><p>You can check where a claim came from, see where sources disagree, and pick up a design where a colleague left off.</p></details>
+<details><summary>Cameras and plate transport</summary><p>A wrist camera shows what the gripper can see. An overhead camera shows where the plate is going. We’re exploring both viewpoints in the simulator, along with a conveyor that carries plates between stations.</p></details>
+<details><summary>Fewer experiments, same answer</summary><p>Can a model learn as much from fewer experiments? RetinaForge tests that against historical retinal data. The model picks which experiment to run next while the recorded result stays hidden.</p><p>Once a scientist approves the pick and the simulated robot runs it, we reveal the real result. That lets us compare how quickly different ways of choosing experiments get to the answer.</p></details></div>
+</section>
+<details id="example"><summary><span>Walkthrough</span><strong>One run, from question to decision</strong></summary>
+<div class="band tour"><h3>What a run looks like in Co-Scientist</h3><p>This is the run from the film: a quick check of how a simulated plate reader responds to a dye. It’s deliberately simple, so you can follow each step from the plan to the robot log to the scientist’s next call.</p>
+<section class="gallery" aria-label="Co-Scientist walkthrough">
+<div class="views" role="group" aria-label="Platform views">
+<button aria-pressed="true"><span>01</span>Plan</button>
+<button aria-pressed="false"><span>02</span>Run</button>
+<button aria-pressed="false"><span>03</span>Review</button>
+<button aria-pressed="false"><span>04</span>Decide</button>
+</div>
+<div class="pictures">
+<div class="gallery-text" aria-live="polite">
+<p><strong>Scientist + AI</strong> Ask a question. Co-Scientist drafts a protocol. You check the plate layout and approve the plan.</p>
+<p hidden><strong>Virtual workcell</strong> Watch two simulated arms share the bench. Every handoff goes in the log.</p>
+<p hidden><strong>AI analysis</strong> Read the AI’s interpretation, with its quality checks, limits and suggested follow-ups.</p>
+<p hidden><strong>Scientist</strong> Compare individual readings with the fitted curve. Decide what to investigate next and bring that question back to the plan.</p>
+<button id="advance">Next step →</button></div>
+<button id="enlarge" aria-label="Enlarge platform screenshot">
+<img loading="lazy" width="1788" height="1121" src="assets/protocol-9c291cdef1d6.png" alt="Co-Scientist protocol editor with the research question, hypothesis and simulated plate layout">
+<img loading="lazy" hidden width="1788" height="1121" src="assets/run-76254b74d83e.png" alt="Co-Scientist’s virtual bench with two arms and the completed run log">
+<img loading="lazy" hidden width="1788" height="1121" src="assets/results-92a5763ee066.png" alt="Co-Scientist’s analysis of reader sensitivity and data quality">
+<img loading="lazy" hidden width="1788" height="1121" src="assets/chart-ddf9c4bfbe55.png" alt="A fitted fluorescence curve and heatmap of the saved plate measurements">
+</button>
+<div class="below"><button id="expand-shot">Enlarge view <svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a href="#test">View the results ↓</a></div>
+</div></section></div>
+<dialog id="preview" aria-label="Platform screenshot"><div><button id="prev" aria-label="Previous screenshot">←</button><strong></strong><button id="next" aria-label="Next screenshot">→</button><button id="close" autofocus>Close ×</button></div><div class="scroll-shot" tabindex="0" role="region" aria-label="Scrollable screenshot"><img alt=""></div></dialog>
+<section id="test" aria-labelledby="test-title">
+<div class="test-copy">
+<div class="kicker">Example run &nbsp; / &nbsp; Instrument check</div><h2 id="test-title">Does twice the dye give twice the signal?</h2>
+<p>We tested a virtual plate reader with six concentrations of fluorescein, a dye that gives off light. Each concentration had two wells. Three wells without dye gave us a baseline.</p>
+<p>At low concentrations, the signal nearly doubled each time. At 5 µM it was <strong>1.77×</strong> the signal at 2.5 µM. The reader’s response was starting to flatten.</p>
+<p class="note">These readings come from a simulation. A physical instrument would need its own calibration.</p>
+<a class="replay" data-jump="14.67" href="#demo">Replay the result ↑</a></div>
+<figure class="curve">
+<div class="curve-title"><strong>Fluorescence</strong><span>Simulated run 03</span></div>
+<svg id="graph" viewBox="0 0 500 260" role="img" aria-label="Simulated fluorescence versus fluorescein concentration. The curve falls below a proportional response at the highest concentration."></svg>
+<div class="compare">
+<button id="decrease" aria-label="Previous concentration pair">←</button>
+<div aria-live="polite"><b id="pair"></b><span id="signal"></span></div>
+<button id="increase" aria-label="Next concentration pair">→</button>
+</div>
+<figcaption>Mean signal in relative fluorescence units (RFU), after subtracting the average blank reading.</figcaption>
+<a id="download" download="Kinesin-reader-run-03.csv">Download simulated readings ↓</a>
+</figure>
+</section>
+</details>
+<section class="row" id="company"><h2>Company</h2>
+<div><h3>Who we are</h3><p>Inside cells, a motor protein called kinesin carries cargo along tiny tracks, over and over. We want robots to do the same for the lab: the repeated transfers that keep work moving.</p><p>We’ve interviewed more than 30 scientists, and three companies want to run a pilot with us.</p>
+<ol class="roadmap" aria-label="Milestones">
+<li><b>Today</b>AI binder design platform and multi-arm workcells, built in simulation.</li>
+<li><b>Q1 2027</b>First experiment on our own robot arms, with the co-scientist live.</li>
+<li><b>Q2 2027</b>Running in five partner labs, starting with iPSC differentiation.</li>
+</ol><h4>Founders</h4>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="social-linkedin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2 M4 9h3.3v11H4z M3.7 5.6a1.95 1.95 0 1 0 3.9 0 1.95 1.95 0 1 0-3.9 0 M9.6 9h3.2v1.5c1.8-3 7.3-2.6 7.3 2.9V20h-3.4v-6c0-3.2-3.7-3-3.7.1V20H9.6Z"/></symbol>
+<symbol id="social-twitter" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M1 2h6.7l5.6 7.5L20 2h2.4l-8 8.9L23 22h-6.7l-6.1-8.1L3 22H.6l8.5-9.5ZM4.5 3.7 17.2 20.3h2.3L6.8 3.7Z"/></symbol>
+<symbol id="social-discord" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 4Q7 3 9 2.8l.8 1.6q2.2-.3 4.4 0l.8-1.6q2 .2 4 1.2 4.5 6 4.7 13.7-2.6 2-6 3l-1.4-2.2 2.3-1.2-.6-.6q-6 2.8-12 0l-.6.6 2.3 1.2-1.4 2.2q-3.4-1-6-3Q.5 10 5 4 M6 12.4a2.1 2.5 0 1 0 4.2 0 2.1 2.5 0 1 0-4.2 0 M13.8 12.4a2.1 2.5 0 1 0 4.2 0 2.1 2.5 0 1 0-4.2 0"/></symbol>
+</svg>
+<div class="team"><div class="founder"><div><strong>Ashi Jain</strong><small>AI in healthcare and biology. Sutter Health, Stanford, biomedical engineering at Johns Hopkins.</small></div><span>CEO</span><div class="socials" role="group" aria-label="Ashi Jain social profiles"><a href="https://www.linkedin.com/in/ajain0911/" aria-label="Ashi Jain on LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" aria-hidden="true"><use href="#social-linkedin" width="20" height="20"/></svg></a></div></div>
+<div class="founder"><div><strong>Rohan Garg</strong><small>Robotics at Stanford, formerly Field AI. Second place in the DARPA TIAMAT Challenge.</small></div><span>CTO</span><div class="socials" role="group" aria-label="Rohan Garg social profiles"><a href="https://www.linkedin.com/in/rohan-garg-26467318b/" aria-label="Rohan Garg on LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" aria-hidden="true"><use href="#social-linkedin" width="20" height="20"/></svg></a></div></div>
+<div class="founder"><div><strong>Vishantan Kumar</strong><small>Director’s Medalist at IIT Delhi. Built ChatEHR at Stanford Health Care.</small></div><span>CSO</span><div class="socials" role="group" aria-label="Vishantan Kumar social profiles"><a href="https://www.linkedin.com/in/vkumar41/" aria-label="Vishantan Kumar on LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" aria-hidden="true"><use href="#social-linkedin" width="20" height="20"/></svg></a></div></div></div>
+</div></section>
+<section id="partner"><div class="kicker">Pilot partners</div><h2>What would you run next?</h2><p>We’re choosing our first partner labs for 2027. If your team runs long cell workflows, or any work that keeps people at the bench after hours, we’d like to hear what you would automate first.</p>
+<a class="cta" href="mailto:info@kinesinrobotics.org?subject=Pilot">Get in touch <svg class="arrow" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<p class="routes">Investors and everyone else: <a href="mailto:info@kinesinrobotics.org">info@kinesinrobotics.org</a></p>
+</section>
+</main>
+<footer><img width="117" height="116" src="assets/Stacked-16f73ebd5dce.svg" alt="Kinesin Robotics"><div><a href="#platform">How it works</a><a href="#uses">Why Kinesin</a><a href="#research">Research</a><a href="#company">Company</a></div><a href="mailto:info@kinesinrobotics.org">info@kinesinrobotics.org</a><a href="#top">Back to top ↑</a></footer>
+<script type="application/json" id="states">[
+ {
+  "x": 0,
+  "wells": [
+   "A1",
+   "B1",
+   "C1"
+  ],
+  "values": [
+   62.9,
+   52.9,
+   71.2
+  ]
+ },
+ {
+  "x": 0.156,
+  "wells": [
+   "A7",
+   "B7"
+  ],
+  "values": [
+   4208.6,
+   4265.5
+  ]
+ },
+ {
+  "x": 0.3125,
+  "wells": [
+   "A6",
+   "B6"
+  ],
+  "values": [
+   8271.3,
+   8216.3
+  ]
+ },
+ {
+  "x": 0.625,
+  "wells": [
+   "A5",
+   "B5"
+  ],
+  "values": [
+   16144.7,
+   16339.3
+  ]
+ },
+ {
+  "x": 1.25,
+  "wells": [
+   "A4",
+   "B4"
+  ],
+  "values": [
+   32747.0,
+   31629.5
+  ]
+ },
+ {
+  "x": 2.5,
+  "wells": [
+   "A3",
+   "B3"
+  ],
+  "values": [
+   61819.8,
+   61728.8
+  ]
+ },
+ {
+  "x": 5,
+  "wells": [
+   "A2",
+   "B2"
+  ],
+  "values": [
+   107857.2,
+   110727.4
+  ]
+ }
+]</script>
+<template id="model-src">assets/scene-4facfcb4ff99.js</template><script src="assets/ui-be62fc432684.js"></script>
+<!-- See licenses.txt -->
+</body>
+</html>

@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1600
+PlayResY: 800
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lab,Helvetica Neue,42,&H00FFFFFF,&H00FFFFFF,&H30241A13,&H30241A13,0,0,0,0,100,100,0,0,3,12,0,2,24,24,46,1
+Style: Ring,Helvetica Neue,30,&H00FFFFFF,&H00FFFFFF,&H002B201B,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.47,Lab,,0,0,0,,Does twice the dye give twice the signal?
+Dialogue: 0,0:00:03.50,0:00:06.86,Lab,,0,0,0,,Six concentrations of fluorescein. Two wells each.
+Dialogue: 0,0:00:06.88,0:00:10.36,Lab,,0,0,0,,The second arm moves the plate to the reader.
+Dialogue: 0,0:00:10.42,0:00:14.62,Lab,,0,0,0,,The reader measures the light from each well.

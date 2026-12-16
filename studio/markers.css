@@ -1,0 +1,32 @@
+.interactive .screen{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.interactive canvas,.interactive #markers{grid-column:1/-1}
+.interactive canvas{grid-row:1;min-width:0}
+.interactive #markers{grid-row:2}
+#markers:not([hidden]){
+ display:grid;grid-template-columns:repeat(3,1fr);position:relative;
+ padding:12px 0;justify-items:center;background:#d9e2e6
+}
+#markers svg{
+ position:absolute;width:100%;left:0;pointer-events:none;overflow:visible;
+ fill:var(--lichen);stroke:var(--classic);stroke-width:1.5;
+ filter:drop-shadow(0 0 1px white)
+}
+#markers path{fill:none;stroke-width:1.2}
+#markers button{
+ position:static;transform:none;padding:0 10px;font-weight:500;
+ width:min(88%,128px);min-height:44px;font-size:clamp(13px,1.1vw,16px)
+}
+#markers button:after{display:none}
+#markers:has(button:is([aria-pressed=true],:hover,:focus-visible)) g{opacity:.32}
+#markers:has(button:nth-child(1):is([aria-pressed=true],:hover,:focus-visible)) g:first-child,
+#markers:has(button:nth-child(2):is([aria-pressed=true],:hover,:focus-visible)) g:nth-child(2),
+#markers:has(button:nth-child(3):is([aria-pressed=true],:hover,:focus-visible)) g:last-child{opacity:1;stroke-width:2.5}
+#markers button[aria-pressed=true]{border-color:var(--classic)}
+.stage.interactive:is(:fullscreen,.big) .screen canvas{max-height:max(80px,calc(100dvh - 300px))}
+@media(max-width:800px){
+ .interactive .caption,.interactive #mode{position:static;grid-row:1}
+ .interactive #mode{margin-right:12px}
+ .interactive canvas{grid-row:2}
+ .interactive #markers{grid-row:3}
+ .stage.interactive:is(:fullscreen,.big) .screen canvas{max-height:max(64px,calc(100dvh - 330px))}
+}
