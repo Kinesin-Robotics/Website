@@ -1,6 +1,6 @@
 # Kinesin workcell film and platform tour
 
-The standalone page in Website/Kinesin-Lab.html embeds a 22-second film, the rotatable three.js model, platform screenshots, fonts, founder links, a results chart and an export of the illustrated run. No server is required. The version with the previous dye placement test is preserved in studio/dye-backup.
+The standalone page in Website/Kinesin-Lab.html embeds a 22-second film, the rotatable three.js model, platform screenshots, fonts, founder links, a results chart and an export of the illustrated run. No server is required.
 
 ## Data and images
 
@@ -12,7 +12,7 @@ From Website/studio, run python3 film/measurements.py to export the selected rea
 
 Run sh build.sh from Website/studio after changing page.html, style.css, the platform images or scene.js. The script uses the three.js and esbuild dependencies from Co-scientist/frontend and embeds the SVGs in Assets. Newsreader and DM Sans are bundled with their licenses.
 
-Website/Kinesin-Workcell.blend contains the animated workcell and camera cuts. Its movements illustrate the handoff rather than reproducing the original simulator trajectory. The browser model shows a full return trip. The film switches from the bench to the data graphic after the scan.
+film/Standard.blend contains the animated workcell and camera cuts. Its movements illustrate the handoff rather than reproducing the original simulator trajectory. The browser model shows a full return trip. The film switches from the bench to the data graphic after the scan.
 
 To regenerate the Blender scene from the interactive animation, run sh film/export.sh and execute film/blender.py in Blender background mode. This replaces film/Standard.blend, so save any custom edits elsewhere first. The render script uses that file. Run film/check.py in Blender on the scene to verify that the highlighted wells match the saved data.
 
