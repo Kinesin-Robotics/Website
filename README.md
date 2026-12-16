@@ -1,8 +1,9 @@
-# Kinesin Robotics website
+# Kinesin Robotics
 
-- `site/` is the built static website. Deploy the contents of this folder.
-- `studio/` holds the source: page copy, styles, scripts, founder details and the film and 3D model assets.
+Edit `Kinesin-Preseed.html`. The page includes the logo, styles, animation and arm data.
 
-To change the site, edit the files in `studio/` and rebuild with `sh build.sh` from that folder. See [studio/README.md](studio/README.md) for build, preview and release steps.
+Run `python3 preview.py` from the repository root and open http://localhost:4173/ for a live preview. The preview server reloads on save.
 
-The build expects two sibling folders next to this repository: `../Assets` for the logo SVGs and `../Co-scientist/frontend` for esbuild and three.js.
+Run `sh studio/build.sh` before committing. Commit both the source and `site/index.html`. Deploy the contents of `site/`. Set `SITE_URL` to the public HTTPS origin at build time to include a canonical URL and sitemap.
+
+The older workcell design and its source assets remain in `studio/` for reference.
